@@ -1,0 +1,8 @@
+# Real family data: never commit
+people.json
+draw.dat
+# Generated pictures, except the fake sample
+*.png
+!sample.png
+__pycache__/
+.DS_Store

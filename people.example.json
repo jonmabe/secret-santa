@@ -1,0 +1,15 @@
+{
+  "event": "Family Not-So-Secret Santa",
+  "limit": "$25",
+  "date": "",
+  "no_swaps": true,
+  "households": [
+    [{"name": "Alex",   "phone": "+15555550101", "text": true},
+     {"name": "Blair",  "phone": "+15555550102", "text": true}],
+    [{"name": "Casey",  "phone": "+15555550103", "text": true},
+     {"name": "Devon",  "phone": "+15555550104", "text": true}],
+    [{"name": "Emery",  "phone": "+15555550105", "text": true},
+     {"name": "Finley", "phone": "+15555550106", "text": true}],
+    [{"name": "Gray",   "phone": "+15555550107", "text": false}]
+  ]
+}
